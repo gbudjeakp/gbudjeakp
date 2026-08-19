@@ -1,29 +1,26 @@
+# Sebastian Gbudje 👋🏿
 
+**Senior Software Engineer · Developer Experience (DevEx) & Infrastructure · Startup Founder**
 
+I build the platforms, tooling, and delivery workflows that help engineering teams ship reliable software faster. My work spans cloud infrastructure, CI/CD, internal developer platforms, and performance-focused systems programming.
 
-# 👋🏿 Hi, I’m Sebastian Gbudje
+## Focus
 
-**Software Engineer (infra Guy) | Game Engine Dev | Startup Founder**
+- Developer Experience: frictionless local-to-production workflows, useful tooling, and automation developers trust
+- Cloud & platform engineering: Kubernetes, Helm, AWS (EKS/ECS), GitOps, Docker, and scalable CI/CD
+- Developer tooling: monorepos (Nx + pnpm), GitHub Actions, observability, and delivery automation
+- Systems & graphics: C, Vulkan, engine architecture, and performance-sensitive software
 
----
+## Building
 
-## What I Do
+- **[RunRight](https://runright.dev)** — self-hosted CI cost governance that profiles CI jobs, recommends right-sized cloud runners, and enforces cost policies.
+- **[Opxium](https://github.com/gbudjeakp/Opxium)** — a custom game engine built in C with Vulkan.
+- **[Songram](https://songram.app/)** — a social platform for music creators that I co-founded.
 
-- Craft scalable systems (React, Node, Docker, Redis, MariaDB)
-- Build **Opxium** – a custom game engine in C using Vulkan  
-- Co-founder of [**Songram**](https://songram.app) – a social platform for music creators  
-- Love blending low-level performance with high-level user experience
+## How I work
 
----
+I care about the engineering experience behind the product: clear architecture, fast feedback loops, dependable automation, and systems that scale without becoming difficult to operate.
 
-## Highlights
-- Monorepo wizardry (NX + pnpm), automated deployments, and clean CI/CD with GitHub Actions
-- Clear, consistent changelogs that actually make sense
+## Connect
 
----
-
-## Always Building
-
-From engines to experiences, I build tools, games, and systems that **connect**, **scale**, and **create value**.
-
-[🔗 GitHub](https://github.com/gbudjeakp) | [🌐 songram.app](https://www.songram.app) | [Check out my website](http://bazcodes.com/)
+[Website](https://bazcodes.com/) · [LinkedIn](https://www.linkedin.com/in/akpevwen-sebastian-gbudje/) · [Blog](https://dev.to/gbudjeakp) · [Songram](https://songram.app/)
