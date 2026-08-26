@@ -16,7 +16,7 @@ I build the platforms, tooling, and delivery workflows that help engineering tea
 - **[RunRight](https://runright.dev)** — self-hosted CI cost governance that profiles CI jobs, recommends right-sized cloud runners, and enforces cost policies.
 - **[Opxium](https://github.com/gbudjeakp/Opxium)** — a custom game engine built in C with Vulkan.
 - **[Songram](https://www.songram.app/)** — a social platform for music creators that I co-founded.
-- **[BurstGrid](https://gbudjeakp.github.io/burstgrid/)** - Elastic CI capacity for high-throughput engineering teams(scienece experiment).
+- **[BurstGrid](https://gbudjeakp.github.io/burstgrid/)** - Elastic CI capacity for high-throughput engineering teams(science experiment).
 
 ## How I work
 
