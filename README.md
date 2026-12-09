@@ -7,7 +7,7 @@ I build the platforms, tooling, and delivery workflows that help engineering tea
 ## Focus
 
 - Developer Experience: frictionless local-to-production workflows, useful tooling, and automation developers trust
-- Cloud & platform engineering: Kubernetes, Helm, AWS (EKS/ECS), GitOps, Docker, and scalable CI/CD
+- Cloud & platform engineering: Kubernetes, Helm, GCP, AWS (EKS/ECS), GitOps, Docker, and scalable CI/CD
 - Developer tooling: monorepos (Nx, turborepo + pnpm), GitHub Actions, Jenkns, observability, and delivery automation
 - Systems & graphics: C, Vulkan, engine architecture, and performance-sensitive software
 
